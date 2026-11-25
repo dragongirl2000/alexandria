@@ -1,0 +1,131 @@
+:root {
+  --barva-primarna: #2d4a3a;
+  --barva-primarna-svetla: #416653;
+  --barva-poudarek: #c9963b;
+  --barva-ozadje: #faf6ef;
+  --barva-besedilo: #2b2b2b;
+  --barva-svetlo: #ffffff;
+  --barva-kartica: #ffffff;
+  --barva-noga: #1f3027;
+  --barva-obroba: #e3d9c6;
+  --barva-vrstica: #f3ece0;
+  --barva-hover: #efe0bd;
+  --barva-opozorilo: #a33a2a;
+  --barva-opozorilo-ozadje: #f8e1dc;
+  --prekrivanje: rgba(20, 30, 25, 0.55);
+  --senca: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== OSNOVA ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  background-color: var(--barva-ozadje);
+  color: var(--barva-besedilo);
+}
+
+img {
+  max-width: 100%;
+}
+
+h1, h2, h3 {
+  font-family: "Lora", serif;
+  color: var(--barva-primarna);
+  line-height: 1.25;
+}
+
+h1 { font-size: 2.4rem; margin: 1.5rem 0 1rem; }
+
+h2 {
+  font-size: 1.8rem;
+  margin-top: 2.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid var(--barva-poudarek);
+}
+
+h3 { font-size: 1.3rem; }
+
+a { color: var(--barva-primarna); }
+
+
+header {
+  position: sticky;      
+  z-index: 100;          
+  display: flex;        
+  justify-content: space-between;  
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--barva-primarna);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: "Lora", serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--barva-svetlo);
+  text-decoration: none;
+}
+
+.logo img {
+  height: 3rem;
+}
+
+
+header nav ul {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;      /* brez pik seznama */
+}
+
+header nav a {
+  display: block;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  color: var(--barva-svetlo);
+  font-weight: 600;
+  text-decoration: none; /* brez podčrtaja */
+}
+
+header nav a:hover {
+  background-color: var(--barva-primarna-svetla);
+}
+
+header nav a.aktivno {
+  background-color: var(--barva-poudarek);
+  color: var(--barva-primarna);
+}
+
+
+main {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;       
+  padding: 1.5rem;
+}
+
+
+footer {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background-color: var(--barva-noga);
+  color: var(--barva-svetlo);
+  border-top: 4px solid var(--barva-poudarek);
+}
+
+footer p { margin: 0.25rem 0; }
+footer a { color: var(--barva-poudarek); }

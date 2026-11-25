@@ -1,0 +1,6 @@
+2026-11-25 | e27a35d | Dodane slike (HEAD -> master, tag: vaja1)
+2026-11-25 | 1c1ac60 | Dodan obrazec za rezervacijo
+2026-11-25 | 9150457 | Dodana stran z recepti
+2026-11-25 | d8a29d2 | Dodana stran z jedilnikom
+2026-11-25 | 2e8332c | Dodana stran O nas
+2026-11-25 | 1bbbe38 | Dodana domača stran
