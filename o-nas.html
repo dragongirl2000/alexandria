@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
   <title>O nas | Alexandria</title>
 </head>
 <body id="vrh">
   <header>
-    <a href="index.html">
-      <img src="slike/logo.png" alt="Logotip restavracije Alexandria" width="200">
+    <a href="index.html" class="logo">
+      <img src="slike/logo.png" alt="Logotip restavracije Alexandria">
       Restavracija Alexandria
     </a>
     <nav>
@@ -17,7 +21,7 @@
         <li><a href="jedilnik.html">Jedilnik</a></li>
         <li><a href="recepti.html">Recepti</a></li>
         <li><a href="rezervacija.html">Rezervacija</a></li>
-        <li><a href="o-nas.html">O nas</a></li>
+        <li><a href="o-nas.html" class="aktivno">O nas</a></li>
       </ul>
     </nav>
   </header>
@@ -26,25 +30,52 @@
 
     <section>
       <h2>Naša zgodba</h2>
-      <figure>
-        <img src="slike/logo.png" alt="Logotip restavracije Alexandria" width="300">
-        <figcaption>Logotip restavracije Alexandria, ustanovljene leta 1996</figcaption>
-      </figure>
-      <p>Restavracijo Alexandria je leta 1996 odprla družina, ki je v Slovenijo prinesla ljubezen do makedonske kuhinje. Začeli smo z majhno kuhinjo in nekaj mizami, danes pa nas obiskujejo gostje od blizu in daleč.</p>
-      <p>Še vedno kuhamo po receptih naših babic in dedkov. Verjamemo, da je dobra hrana najlepši razlog za druženje, zato vsakega gosta sprejmemo kot družinskega prijatelja.</p>
+      <div class="zgodba">
+        <div>
+          <p>Zgodba naše restavracije ALEXANDRIA se je začela leta 1996, ko sta Jana in Pavle Petrovski, zakonca iz Makedonije, svojo ljubezen do tradicionalne makedonske kuhinje želela predstaviti tudi širšemu krogu ljudi. Oba sta odraščala v družinah, kjer je imela domača kuhinja posebno mesto. Ljubezen do kuhanja, priprave tradicionalnih jedi in gostoljubja sta podedovala od svojih staršev in starih staršev.</p>
+          <p>Pavle je že od mladih let rad preživljal čas v kuhinji s svojo družino, kjer se je naučil pripravljati tradicionalne makedonske jedi. Jana pa je razvila poseben občutek za pripravo domačih jedi in sladic. Njuna skupna strast ju je spodbudila, da sta leta 1996 odprla restavracijo ALEXANDRIA.</p>
+          <p>Od začetka sta želela ustvariti prostor, kjer bi gostje lahko spoznali pristne okuse Makedonije, uživali v domači hrani in se počutili dobrodošle. V ponudbo sta vključila tradicionalne specialitete, kot so tavče gravče, pastrmajlija, ohridska postrv in različne domače sladice.</p>
+          <p>Z leti je restavracija postala družinski projekt, v katerem se še danes ohranjajo tradicionalni recepti, kuharsko znanje in vrednote, ki sta jih Jana in Pavle prinesla iz svoje domovine.</p>
+        </div>
+          <figure>
+          <img src="slike/postrv.png" alt="Postrv na žaru">
+          <figcaption>Postrv, ena od naših specialitet</figcaption>
+          </figure>
+       </div>
+      
+    </section>
+
+    <section>
+      <h2>Naša tradicija</h2>
+      <p>Posebnost restavracije ALEXANDRIA je ohranjanje tradicionalnih makedonskih receptov, ki se prenašajo iz generacije v generacijo. Pri pripravi jedi dajemo poudarek kakovostnim sestavinam, pristnim okusom in skrbni pripravi hrane.</p>
+      <p>Naš cilj je gostom približati makedonsko kulinariko ter jim ponuditi delček makedonske kulture in gostoljubja.</p>
+    </section>
+
+    <section>
+      <h2>Naše poslanstvo</h2>
+      <p>Verjamemo, da dobra hrana povezuje ljudi. Zato želimo v restavraciji ALEXANDRIA ustvarjati prijetno vzdušje, v katerem se prepletajo tradicija, družina in ljubezen do kulinarike.</p>
+      <p>Naša zgodba se je začela leta 1996, vendar se nadaljuje z vsakim gostom, ki prestopi naš prag.</p>
     </section>
 
     <section>
       <h2>Delovni čas</h2>
-      <ul>
-        <li>Ponedeljek: zaprto</li>
-        <li>Torek: 12.00–22.00</li>
-        <li>Sreda: 12.00–22.00</li>
-        <li>Četrtek: 12.00–22.00</li>
-        <li>Petek: 12.00–22.00</li>
-        <li>Sobota: 12.00–22.00</li>
-        <li>Nedelja: 12.00–22.00</li>
-      </ul>
+      <table class="delovni-cas">
+        <caption>Delovni čas restavracije</caption>
+        <thead>
+          <tr><th>Dan</th><th>Odprto</th></tr>
+        </thead>
+        <tbody>
+          
+          
+         <tr><td>Ponedeljek</td><td>13:00–22:00</td></tr>
+          <tr><td>Torek</td><td>13:00–22:00</td></tr>
+          <tr><td>Sreda</td><td>13:00–22:00</td></tr>
+          <tr><td>Četrtek</td><td>13:00–22:00</td></tr>
+          <tr><td>Petek</td><td>13:00–22:00</td></tr>
+          <tr class="zaprto"><td>Sobota</td><td>ZAPRTO</td></tr>
+          <tr><td>Nedelja</td><td>12:00–20:00</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <section>
@@ -54,7 +85,7 @@
         Glavni trg 10<br>
         2000 Maribor
       </address>
-      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=15.644053816795351%2C46.55694034125114%2C15.646542906761171%2C46.55818896970852&amp;layer=mapnik&amp;marker=46.557565%2C15.645298" width="425" height="350" title="Zemljevid lokacije restavracije Alexandria"></iframe>
+      <iframe class="zemljevid" src="https://www.openstreetmap.org/export/embed.html?bbox=15.644053816795351%2C46.55694034125114%2C15.646542906761171%2C46.55818896970852&amp;layer=mapnik&amp;marker=46.557565%2C15.645298" title="Zemljevid lokacije restavracije Alexandria"></iframe>
       <p><small><a href="https://www.openstreetmap.org/#map=19/46.557565/15.645298">Prikaži večji zemljevid</a></small></p>
     </section>
   </main>
