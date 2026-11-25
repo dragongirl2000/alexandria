@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rezervacija | Alexandria</title>
+</head>
+<body id="vrh">
+  <header>
+    <a href="index.html">
+      <img src="slike/logo.png" alt="Logotip restavracije Alexandria" width="200">
+      Restavracija Alexandria
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Domov</a></li>
+        <li><a href="jedilnik.html">Jedilnik</a></li>
+        <li><a href="recepti.html">Recepti</a></li>
+        <li><a href="rezervacija.html">Rezervacija</a></li>
+        <li><a href="o-nas.html">O nas</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Rezervacija mize</h1>
+    <p>Mizo lahko rezervirate od torka do nedelje med 12.00 in 21.00. Ob ponedeljkih je restavracija zaprta. Za skupine, večje od 12 oseb, nas prosim pokličite.</p>
+
+    <form action="rezervacija.html" method="get">
+
+      <fieldset>
+        <legend>Kontaktni podatki</legend>
+        <p>
+          <label for="ime">Ime in priimek</label>
+          <input type="text" id="ime" name="ime" placeholder="Janez Novak">
+        </p>
+        <p>
+          <label for="eposta">Elektronska pošta</label>
+          <input type="email" id="eposta" name="eposta" placeholder="janez.novak@primer.si">
+        </p>
+        <p>
+          <label for="telefon">Telefon</label>
+          <input type="tel" id="telefon" name="telefon" placeholder="040 123 456">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Podrobnosti rezervacije</legend>
+        <p>
+          <label for="datum">Datum</label>
+          <input type="date" id="datum" name="datum">
+        </p>
+        <p>
+          <label for="ura">Ura</label>
+          <input type="time" id="ura" name="ura" min="12:00" max="21:00">
+        </p>
+        <p>
+          <label for="osebe">Število oseb</label>
+          <input type="number" id="osebe" name="osebe" min="1" max="12" value="2">
+        </p>
+        <p>
+          <label for="prostor">Prostor</label>
+          <select id="prostor" name="prostor">
+            <option value="notranjost">Notranjost</option>
+            <option value="terasa">Terasa</option>
+            <option value="zasebna-soba">Zasebna soba</option>
+          </select>
+        </p>
+        <p>Priložnost</p>
+        <p>
+          <input type="radio" id="p-brez" name="priloznost" value="brez" checked>
+          <label for="p-brez">Brez</label>
+          <input type="radio" id="p-rojstni-dan" name="priloznost" value="rojstni-dan">
+          <label for="p-rojstni-dan">Rojstni dan</label>
+          <input type="radio" id="p-obletnica" name="priloznost" value="obletnica">
+          <label for="p-obletnica">Obletnica</label>
+          <input type="radio" id="p-poslovno" name="priloznost" value="poslovno-srecanje">
+          <label for="p-poslovno">Poslovno srečanje</label>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Dodatne želje</legend>
+        <p>Prehranske omejitve</p>
+        <p>
+          <input type="checkbox" id="vegetarijansko" name="prehrana" value="vegetarijansko">
+          <label for="vegetarijansko">Vegetarijansko</label>
+          <input type="checkbox" id="vegansko" name="prehrana" value="vegansko">
+          <label for="vegansko">Vegansko</label>
+          <input type="checkbox" id="brez-glutena" name="prehrana" value="brez-glutena">
+          <label for="brez-glutena">Brez glutena</label>
+          <input type="checkbox" id="brez-laktoze" name="prehrana" value="brez-laktoze">
+          <label for="brez-laktoze">Brez laktoze</label>
+        </p>
+        <p>
+          <label for="opombe">Opombe</label><br>
+          <textarea id="opombe" name="opombe" cols="50" rows="5" placeholder="Npr. potrebujemo otroški stolček."></textarea>
+        </p>
+        <p>
+          <input type="checkbox" id="soglasje" name="soglasje" value="da" required>
+          <label for="soglasje">Strinjam se z obdelavo osebnih podatkov</label>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Pošlji rezervacijo</button>
+        <button type="reset">Ponastavi</button>
+      </p>
+    </form>
+  </main>
+  <footer>
+    <address>
+      Restavracija Alexandria<br>
+      Glavni trg 10, 2000 Maribor<br>
+      Telefon: <a href="tel:+38622345678">02 234 56 78</a><br>
+      E-pošta: <a href="mailto:info@alexandria.si">info@alexandria.si</a>
+    </address>
+    <p>© 2026 Hristina Damyanoska</p>
+  </footer>
+</body>
+</html>
