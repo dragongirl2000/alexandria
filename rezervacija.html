@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
   <title>Rezervacija | Alexandria</title>
 </head>
 <body id="vrh">
   <header>
-    <a href="index.html">
-      <img src="slike/logo.png" alt="Logotip restavracije Alexandria" width="200">
+    <a href="index.html" class="logo">
+      <img class="logo" src="slike/logo.png" alt="Logotip restavracije Alexandria">
       Restavracija Alexandria
     </a>
     <nav>
@@ -16,7 +20,7 @@
         <li><a href="index.html">Domov</a></li>
         <li><a href="jedilnik.html">Jedilnik</a></li>
         <li><a href="recepti.html">Recepti</a></li>
-        <li><a href="rezervacija.html">Rezervacija</a></li>
+        <li><a href="rezervacija.html" class="aktivno">Rezervacija</a></li>
         <li><a href="o-nas.html">O nas</a></li>
       </ul>
     </nav>
@@ -25,21 +29,29 @@
     <h1>Rezervacija mize</h1>
     <p>Mizo lahko rezervirate od torka do nedelje med 12.00 in 21.00. Ob ponedeljkih je restavracija zaprta. Za skupine, večje od 12 oseb, nas prosim pokličite.</p>
 
-    <form action="rezervacija.html" method="get">
+    <form action="rezervacija.html" method="post">
 
       <fieldset>
         <legend>Kontaktni podatki</legend>
         <p>
+          <div class="vrstica">
           <label for="ime">Ime in priimek</label>
           <input type="text" id="ime" name="ime" placeholder="Janez Novak">
+           </div>
         </p>
         <p>
+          <div class="vrstica">
           <label for="eposta">Elektronska pošta</label>
           <input type="email" id="eposta" name="eposta" placeholder="janez.novak@primer.si">
+        </div>
+
         </p>
         <p>
+
+      <div class="vrstica">
           <label for="telefon">Telefon</label>
           <input type="tel" id="telefon" name="telefon" placeholder="040 123 456">
+         </div>
         </p>
       </fieldset>
 
@@ -58,13 +70,16 @@
           <input type="number" id="osebe" name="osebe" min="1" max="12" value="2">
         </p>
         <p>
+          <div class="vrstica">
           <label for="prostor">Prostor</label>
           <select id="prostor" name="prostor">
             <option value="notranjost">Notranjost</option>
             <option value="terasa">Terasa</option>
             <option value="zasebna-soba">Zasebna soba</option>
           </select>
+          </div>
         </p>
+        <div class="vrstica">
         <p>Priložnost</p>
         <p>
           <input type="radio" id="p-brez" name="priloznost" value="brez" checked>
@@ -75,6 +90,7 @@
           <label for="p-obletnica">Obletnica</label>
           <input type="radio" id="p-poslovno" name="priloznost" value="poslovno-srecanje">
           <label for="p-poslovno">Poslovno srečanje</label>
+        </div>
         </p>
       </fieldset>
 
@@ -102,8 +118,10 @@
       </fieldset>
 
       <p>
+         <div class="gumbi">
         <button type="submit">Pošlji rezervacijo</button>
         <button type="reset">Ponastavi</button>
+         </div>
       </p>
     </form>
   </main>
