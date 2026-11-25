@@ -129,3 +129,205 @@ footer {
 
 footer p { margin: 0.25rem 0; }
 footer a { color: var(--barva-poudarek); }
+
+.tabela-jedi {
+  width: 100%;
+  border-collapse: collapse;   /* združi obrobe celic */
+  background-color: var(--barva-kartica);
+  box-shadow: var(--senca);
+}
+
+.tabela-jedi th,
+.tabela-jedi td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--barva-obroba);
+}
+
+.tabela-jedi thead {
+  background-color: var(--barva-primarna);
+  color: var(--barva-svetlo);
+}
+
+.tabela-jedi tbody tr:nth-child(even) {   /* vsaka druga vrstica */
+  background-color: var(--barva-vrstica);
+}
+
+/* hover mora biti POD nth-child, da zmaga */
+.tabela-jedi tbody tr:hover {
+  background-color: var(--barva-hover);
+}
+
+/* zadnji stolpec (cena) desno */
+.tabela-jedi th:last-child,
+.tabela-jedi td:last-child {
+  text-align: right;
+  font-weight: 700;
+}
+bash
+git add .
+git commit -m "Oblikovane tabele na jedilniku"
+Korak 4: rezervacija.html
+
+HTML: vsak par oznaka + polje daj v svoj div class="vrstica", skupine pa v fieldset z legend:
+
+html
+<form>
+  <fieldset>
+    <legend>Kontaktni podatki</legend>
+    <div class="vrstica">
+      <label for="ime">Ime in priimek</label>
+      <input type="text" id="ime" name="ime">
+    </div>
+    <!-- ostale vrstice enako -->
+  </fieldset>
+
+  <div class="gumbi">
+    <button type="submit" class="gumb">Pošlji rezervacijo</button>
+    <button type="reset" class="gumb gumb-ponastavi">Ponastavi</button>
+  </div>
+</form>
+
+Za radio gumbe in potrditvena polja (checkbox) naredi eno vrstica, v kateri je oznaka »Priložnost« in v drugem stolpcu skupaj vsi gumbi.
+
+CSS:
+
+css
+/* ===== REZERVACIJA ===== */
+form fieldset {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  border: none;
+  border-top: 3px solid var(--barva-primarna);
+  border-radius: 0.75rem;
+  background-color: var(--barva-kartica);
+  box-shadow: var(--senca);
+}
+
+form legend {
+  padding: 0.4rem 1rem;
+  border-radius: 2rem;
+  background-color: var(--barva-primarna);
+  color: var(--barva-svetlo);
+  font-family: "Lora", serif;
+  font-weight: 700;
+}
+
+.vrstica {
+  display: grid;
+  grid-template-columns: 12rem 1fr;   /* oznake | polja */
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="date"],
+form input[type="time"],
+form input[type="number"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 2px solid var(--barva-obroba);
+  border-radius: 0.5rem;
+  background-color: var(--barva-kartica);
+  color: var(--barva-besedilo);
+  font: inherit;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  outline: none;
+  border-color: var(--barva-primarna);   /* ko vpisujemo */
+}
+
+/* ===== GUMBI ===== */
+.gumbi {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.gumb {
+  padding: 0.8rem 1.6rem;
+  border: 2px solid var(--barva-primarna);
+  border-radius: 2rem;
+  background-color: var(--barva-primarna);
+  color: var(--barva-svetlo);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;                       /* rokica */
+}
+
+.gumb:hover {
+  background-color: var(--barva-primarna-svetla);
+}
+
+.gumb-ponastavi {                        /* manj izrazit */
+  border-color: var(--barva-obroba);
+  background-color: transparent;
+  color: var(--barva-primarna);
+}
+
+.gumb-ponastavi:hover {
+  background-color: var(--barva-vrstica);
+}
+
+
+.kazalo ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.kazalo a {
+  display: block;
+  padding: 0.5rem 1.2rem;
+  border: 2px solid var(--barva-primarna);
+  border-radius: 2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.kazalo a:hover {
+  background-color: var(--barva-primarna);
+  color: var(--barva-svetlo);
+}
+
+.recept {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background-color: var(--barva-kartica);
+  box-shadow: var(--senca);
+  scroll-margin-top: 5rem;   
+
+.recept h2 {
+  margin-top: 0;
+}
+
+.recept-zgoraj {
+  display: grid;
+  grid-template-columns: 1fr 1fr;   
+}
+
+.recept-zgoraj img {
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+
+.recept h3 {
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid var(--barva-poudarek);
+}
