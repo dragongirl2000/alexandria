@@ -4,32 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:weight@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/meni.js" defer></script>
   <title>Domov | Alexandria</title>
 </head>
 <body id="vrh">
   <header>
-  <a href="index.html" class="logo">
-  <img src="slike/logo.png" alt="Logotip restavracije Alexandria">
-  Restavracija Alexandria
-</a>
-    <nav>
+    <a href="index.html" class="logo">
+      <img src="slike/logo.png" alt="Logotip restavracije Alexandria">
+      Restavracija Alexandria
+    </a>
+    <button type="button" class="meni-gumb" aria-expanded="false" aria-controls="glavni-meni" aria-label="Meni">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <nav id="glavni-meni">
       <ul>
-        <li><a href="index.html" class="aktivno">Domov</a></li>
-        <li><a href="jedilnik.html">Jedilnik</a></li>
-        <li><a href="recepti.html">Recepti</a></li>
-        <li><a href="rezervacija.html">Rezervacija</a></li>
-        <li><a href="o-nas.html">O nas</a></li>
+        <li><a href="index.html" class="aktivno"><i class="fa-solid fa-house" aria-hidden="true"></i> Domov</a></li>
+        <li><a href="jedilnik.html"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Jedilnik</a></li>
+        <li><a href="recepti.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Recepti</a></li>
+        <li><a href="rezervacija.html"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Rezervacija</a></li>
+        <li><a href="o-nas.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> O nas</a></li>
       </ul>
     </nav>
   </header>
+
   <main>
     <section class="uvod">
       <h1>Okus Makedonije, ki greje srce</h1>
       <p>Že od leta 1996 vas v restavraciji Alexandria vabimo k mizi, na kateri se srečata tradicija in domača gostoljubnost.</p>
-      <p><a href="rezervacija.html">Rezervirajte mizo</a></p>
+      <p><a href="rezervacija.html"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Rezervirajte mizo</a></p>
     </section>
 
     <section>
@@ -40,43 +46,47 @@
 
     <section>
       <h2>Izpostavljene jedi</h2>
+      <div class="kartice">
+        <article class="kartica">
+          <figure>
+            <img src="slike/sopska-solata.jpg" alt="Šopska solata s trdim sirom" width="300">
+            <figcaption>Šopska solata, pokrita z obilo sira</figcaption>
+          </figure>
+          <h3>Šopska solata</h3>
+          <p>Sveži paradižnik, kumare in paprika, prelito z oljčnim oljem in posuto z drobno naribanim belim sirom.</p>
+        </article>
 
-      <article>
-        <figure>
-          <img src="slike/sopska-solata.jpg" alt="Šopska solata s trdim sirom" width="300">
-          <figcaption>Šopska solata, pokrita z obilo sira</figcaption>
-        </figure>
-        <h3>Šopska solata</h3>
-        <p>Sveži paradižnik, kumare in paprika, prelito z oljčnim oljem in posuto z drobno naribanim belim sirom.</p>
-      </article>
+        <article class="kartica">
+  <span class="znacka"><i class="fa-solid fa-star" aria-hidden="true"></i> Novo</span>
+  <figure>
+    <img src="slike/postrv.png" alt="Postrv na žaru z zelišči in limono" width="300">
+    <figcaption>Postrv na žaru z zelišči</figcaption>
+  </figure>
+  <h3>Postrv na žaru</h3>
+  <p>Cela postrv, pečena z zelišči, česnom in svežo limono, postrežena na solati.</p>
+</article>
 
-      <article>
-        <figure>
-          <img src="slike/postrv.png" alt="Postrv na žaru z zelišči in limono" width="300">
-          <figcaption>Postrv na žaru z zelišči</figcaption>
-        </figure>
-        <h3>Postrv na žaru</h3>
-        <p>Cela postrv, pečena z zelišči, česnom in svežo limono, postrežena na solati.</p>
-      </article>
-
-      <article>
-        <figure>
-          <img src="slike/sutlijas.webp" alt="Skleda sutlijaša z medom in cimetom" width="300">
-          <figcaption>Sutlijaš z medom in cimetom</figcaption>
-        </figure>
-        <h3>Sutlijaš</h3>
-        <p>Kremast rižev narastek, ki ga postrežemo z medom in cimetom. Sladica kot iz babičine kuhinje.</p>
-      </article>
+        <article class="kartica">
+          <figure>
+            <img src="slike/sutlijas.webp" alt="Skleda sutlijaša z medom in cimetom" width="300">
+            <figcaption>Sutlijaš z medom in cimetom</figcaption>
+          </figure>
+          <h3>Sutlijaš</h3>
+          <p>Kremast rižev narastek, ki ga postrežemo z medom in cimetom. Sladica kot iz babičine kuhinje.</p>
+        </article>
+      </div>
     </section>
   </main>
+
   <footer>
     <address>
-      Restavracija Alexandria<br>
-      Glavni trg 10, 2000 Maribor<br>
-      Telefon: <a href="tel:+38622345678">02 234 56 78</a><br>
-      E-pošta: <a href="mailto:info@alexandria.si">info@alexandria.si</a>
+      <strong>Restavracija Alexandria</strong><br>
+      <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Glavni trg 10, 2000 Maribor<br>
+      <i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+38622345678">02 234 56 78</a><br>
+      <i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:info@alexandria.si">info@alexandria.si</a>
     </address>
     <p>© 2026 Hristina Damyanoska</p>
   </footer>
 </body>
 </html>
+

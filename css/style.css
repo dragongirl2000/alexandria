@@ -1,4 +1,5 @@
 :root {
+    color-scheme: light dark;
   --barva-primarna: #2d4a3a;
   --barva-primarna-svetla: #416653;
   --barva-poudarek: #c9963b;
@@ -179,7 +180,7 @@ footer address {
   text-decoration: none;
 }
 
-/* ===== INDEX: KARTICE ===== */
+
 .kartice {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -225,7 +226,7 @@ footer address {
   text-transform: uppercase;
 }
 
-/* ===== JEDILNIK ===== */
+
 .tabela-jedi {
   width: 100%;
   border-collapse: collapse;
@@ -489,4 +490,257 @@ form textarea:focus {
   margin: 1rem 0;
   border: none;
   border-radius: 0.75rem;
+}
+
+
+*/3 vaja*/
+
+.meni-gumb {
+  display: none;
+  padding: 0.25rem 0.6rem;
+  border: none;
+  background: none;
+  color: var(--barva-svetlo);
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+
+a,
+.gumb,
+.meni-gumb {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.kartica {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kartica:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes pojavi {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.uvod h1 {
+  animation: pojavi 1s ease-out both;
+}
+
+
+@media (min-width: 600px) and (max-width: 1000px) {
+  header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  header nav ul {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .kartice {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.tabela-drsenje {
+  overflow-x: auto;
+}
+
+.tabela-jedi {
+  min-width: 34rem;
+}
+
+@media (max-width: 599px) {
+  header {
+    flex-wrap: wrap;
+    padding: 0.75rem 1rem;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  .logo img {
+    height: 2.5rem;
+  }
+
+  .meni-gumb {
+    display: block;
+  }
+
+  header nav {
+    display: none;
+    flex-basis: 100%;
+  }
+
+  header nav.odprto {
+    display: block;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    gap: 0.25rem;
+    padding-top: 0.75rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  .uvod h1 {
+    font-size: 2rem;
+  }
+
+  .kartice {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --barva-poudarek: #d4a24a;
+    --barva-ozadje: #121a16;
+    --barva-besedilo: #ece6d8;
+    --barva-kartica: #1d2823;
+    --barva-noga: #0c120f;
+    --barva-obroba: #34443b;
+    --barva-vrstica: #232f29;
+    --barva-hover: #2e3d35;
+    --barva-opozorilo: #f0a090;
+    --barva-opozorilo-ozadje: #3b1f1a;
+    --senca: 0 2px 8px rgba(0, 0, 0, 0.5);
+    --barva-naslov: #e0b25a;
+    --barva-povezava: #e0b25a;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .kartica:hover {
+    transform: none;
+  }
+}
+
+
+form input,
+form select,
+form textarea {
+  min-width: 0;
+}
+
+.oznaka {
+  font-weight: 600;
+}
+
+.izbire {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.izbire label {
+  font-weight: 400;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: var(--barva-poudarek);
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  border-color: var(--barva-naslov);
+  outline: 2px solid var(--barva-naslov);
+  outline-offset: 1px;
+}
+
+@media (max-width: 599px) {
+  .vrstica {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  form fieldset {
+    padding: 1rem;
+  }
+
+  .gumbi {
+    flex-direction: column;
+  }
+}
+
+
+.recept {
+  scroll-margin-top: 6rem;
+}
+
+.na-vrh {
+  text-align: right;
+}
+
+@media (min-width: 600px) and (max-width: 1000px) {
+  .recept {
+    scroll-margin-top: 8.5rem; 
+  }
+}
+
+@media (max-width: 599px) {
+  .recept {
+    padding: 1rem;
+    scroll-margin-top: 5rem;
+  }
+
+  .recept-zgoraj {
+    grid-template-columns: 1fr; 
+  }
+
+  .kazalo ul {
+    flex-direction: column;
+  }
+}
+
+
+.zemljevid {
+  color-scheme: light; 
+}
+
+.delovni-cas td:first-child {
+  font-weight: 600;
+}
+
+@media (max-width: 599px) {
+  .zgodba {
+    grid-template-columns: 1fr; 
+  }
+
+  .delovni-cas {
+    max-width: none;
+  }
+
+  .zemljevid {
+    height: 300px;
+  }
 }
