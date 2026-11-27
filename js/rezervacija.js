@@ -6,7 +6,7 @@ const DNEVI_V_MESTNIKU = ["nedeljah", "ponedeljkih", "torkih", "sredah", "četrt
 
 
 const REGEX_EPOSTA = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
-// Slovenska številka: 040 123 456 ali 040123456
+
 const REGEX_TELEFON = /^0\d{2}( \d{3} \d{3}|\d{6})$/;
 
 const obrazec = document.querySelector("form");
