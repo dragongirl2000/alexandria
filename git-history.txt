@@ -1,3 +1,5 @@
+34e9a6e Popravljena pot do js/meni.js
+3721ef1 Posodobljena zgodovina gita
 835cca3 O nas: odzivna zgodba, delovni čas in zemljevid
 ab1d04c Recepti: en stolpec na telefonu in ikone
 304a0a3 Rezervacija: odzivni obrazec in popravljen HTML
