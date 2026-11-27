@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/meni.js" defer></script>
+  <script src="js/jedilnik.js" defer></script>
 </head>
 <body id="vrh">
   <header>
@@ -34,59 +35,14 @@
     <h1>Jedilnik</h1>
     <p>Cene so v evrih in vključujejo DDV. Če imate alergijo, nam prosim povejte, preden naročite.</p>
 
-    <section>
-      <h2>Predjedi</h2>
-      <div class="tabela-drsenje">
-        <table class="tabela-jedi">
-          <caption>Predjedi</caption>
-          <thead>
-            <tr><th>Jed</th><th>Opis</th><th>Alergeni</th><th>Cena</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Šopska solata</td><td>Paradižnik, kumare, paprika in beli sir</td><td>Mleko</td><td>6,50 €</td></tr>
-            <tr><td>Ajvar s pogačo</td><td>Domač pečen ajvar s toplo pogačo</td><td>Gluten</td><td>5,90 €</td></tr>
-            <tr><td>Tarator</td><td>Hladna juha iz jogurta, kumar in česna</td><td>Mleko</td><td>5,50 €</td></tr>
-            <tr><td>Pečene paprike s sirom</td><td>Pečene paprike z drobljenim sirom in česnom</td><td>Mleko</td><td>7,20 €</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+    <div class="filtri" role="group" aria-label="Filtriranje jedi po kategoriji">
+      <button type="button" class="gumb gumb-filter izbrano" data-kategorija="Vse" aria-pressed="true">Vse</button>
+      <button type="button" class="gumb gumb-filter" data-kategorija="Predjedi" aria-pressed="false">Predjedi</button>
+      <button type="button" class="gumb gumb-filter" data-kategorija="Glavne jedi" aria-pressed="false">Glavne jedi</button>
+      <button type="button" class="gumb gumb-filter" data-kategorija="Sladice" aria-pressed="false">Sladice</button>
+    </div>
 
-    <section>
-      <h2>Glavne jedi</h2>
-      <div class="tabela-drsenje">
-        <table class="tabela-jedi">
-          <caption>Glavne jedi</caption>
-          <thead>
-            <tr><th>Jed</th><th>Opis</th><th>Alergeni</th><th>Cena</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Postrv na žaru</td><td>Cela postrv z zelišči in limono</td><td>Ribe</td><td>17,90 €</td></tr>
-            <tr><td>Tavče gravče</td><td>Počasi pečen fižol v glinenem loncu</td><td>Brez alergenov</td><td>11,50 €</td></tr>
-            <tr><td>Mešano meso na žaru</td><td>Čevapčiči, pleskavica in ražnjiči s prilogo</td><td>Gluten</td><td>16,90 €</td></tr>
-            <tr><td>Polnjene paprike</td><td>Paprike z mletim mesom in rižem v paradižnikovi omaki</td><td>Jajca</td><td>12,80 €</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section>
-      <h2>Sladice</h2>
-      <div class="tabela-drsenje">
-        <table class="tabela-jedi">
-          <caption>Sladice</caption>
-          <thead>
-            <tr><th>Jed</th><th>Opis</th><th>Alergeni</th><th>Cena</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Sutlijaš</td><td>Rižev narastek z medom in cimetom</td><td>Mleko</td><td>5,50 €</td></tr>
-            <tr><td>Tulumbe</td><td>Ocvrto testo v sladkem sirupu</td><td>Gluten, jajca</td><td>5,90 €</td></tr>
-            <tr><td>Baklava</td><td>Plasti listnatega testa z orehi in sirupom</td><td>Gluten, oreščki</td><td>6,20 €</td></tr>
-            <tr><td>Palačinke z medom</td><td>Tanke palačinke z medom in mletimi orehi</td><td>Gluten, mleko, jajca, oreščki</td><td>6,00 €</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+    <div id="jedilnik"></div>
   </main>
   <footer>
     <address>
