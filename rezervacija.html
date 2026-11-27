@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/meni.js" defer></script>
+  <script src="js/rezervacija.js" defer></script>
   <title>Rezervacija | Alexandria</title>
 </head>
 <body id="vrh">
@@ -34,7 +35,8 @@
     <h1>Rezervacija mize</h1>
     <p>Mizo lahko rezervirate od torka do nedelje med 12.00 in 21.00. Ob ponedeljkih je restavracija zaprta. Za skupine, večje od 12 oseb, nas prosim pokličite.</p>
 
-    <form action="rezervacija.html" method="post">
+    <form action="rezervacija.html" method="post" novalidate>
+     
 
       <fieldset>
         <legend>Kontaktni podatki</legend>
@@ -140,6 +142,7 @@
         <button type="reset" class="gumb gumb-ponastavi"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Ponastavi</button>
       </div>
     </form>
+    <div id="povzetek" aria-live="polite"></div>
   </main>
   <footer>
     <address>
