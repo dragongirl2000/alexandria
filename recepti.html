@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/meni.js" defer></script>
+  <script src="js/recepti.js" defer></script>
   <title>Recepti | Alexandria</title>
 </head>
 <body id="vrh">
@@ -52,16 +53,16 @@
           <figcaption>Šopska solata, pripravljena za serviranje</figcaption>
         </figure>
         <div>
-          <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Čas priprave: 10 minut · <i class="fa-solid fa-users" aria-hidden="true"></i> Število porcij: 4</p>
+          <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Čas priprave: 10 minut · <i class="fa-solid fa-users" aria-hidden="true"></i> <label for="porcije-sopska-solata">Število porcij:</label> <input type="number" class="porcije" id="porcije-sopska-solata" min="1" max="12" value="4" data-osnova="4"></p>
           <h3><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i> Sestavine</h3>
           <ul>
-            <li>4 srednje veliki paradižniki</li>
-            <li>2 kumari</li>
-            <li>1 zelena paprika</li>
-            <li>1 manjša čebula</li>
-            <li>200 g belega sira</li>
-            <li>3 žlice oljčnega olja</li>
-            <li>1 ščepec soli</li>
+            <li><span data-kolicina="4">4</span> srednje veliki paradižniki</li>
+            <li><span data-kolicina="2">2</span> kumari</li>
+            <li><span data-kolicina="1">1</span> zelena paprika</li>
+            <li><span data-kolicina="1">1</span> manjša čebula</li>
+            <li><span data-kolicina="200">200</span> g belega sira</li>
+            <li><span data-kolicina="3">3</span> žlice oljčnega olja</li>
+            <li><span data-kolicina="1">1</span> ščepec soli</li>
           </ul>
         </div>
       </div>
@@ -84,16 +85,16 @@
           <figcaption>Postrv na žaru s peteršiljem in limono</figcaption>
         </figure>
         <div>
-          <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Čas priprave: 45 minut · <i class="fa-solid fa-users" aria-hidden="true"></i> Število porcij: 2</p>
+          <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Čas priprave: 45 minut · <i class="fa-solid fa-users" aria-hidden="true"></i> <label for="porcije-postrv">Število porcij:</label> <input type="number" class="porcije" id="porcije-postrv" min="1" max="12" value="2" data-osnova="2"></p>
           <h3><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i> Sestavine</h3>
           <ul>
-            <li>2 celi postrvi (po 300 g)</li>
-            <li>2 stroka česna</li>
-            <li>1 limona</li>
-            <li>4 žlice oljčnega olja</li>
-            <li>3 žlice sesekljanega peteršilja</li>
-            <li>1 žlička soli</li>
-            <li>0,5 žličke črnega popra</li>
+            <li><span data-kolicina="2">2</span> celi postrvi (po 300 g)</li>
+            <li><span data-kolicina="2">2</span> stroka česna</li>
+            <li><span data-kolicina="1">1</span> limona</li>
+            <li><span data-kolicina="4">4</span> žlice oljčnega olja</li>
+            <li><span data-kolicina="3">3</span> žlice sesekljanega peteršilja</li>
+            <li><span data-kolicina="1">1</span> žlička soli</li>
+            <li><span data-kolicina="0.5">0,5</span> žličke črnega popra</li>
           </ul>
         </div>
       </div>
@@ -116,15 +117,15 @@
           <figcaption>Sutlijaš z medom in cimetom</figcaption>
         </figure>
         <div>
-          <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Čas priprave: 40 minut · <i class="fa-solid fa-users" aria-hidden="true"></i> Število porcij: 4</p>
+          <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Čas priprave: 40 minut · <i class="fa-solid fa-users" aria-hidden="true"></i> <label for="porcije-sutlijas">Število porcij:</label> <input type="number" class="porcije" id="porcije-sutlijas" min="1" max="12" value="4" data-osnova="4"></p>
           <h3><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i> Sestavine</h3>
           <ul>
-            <li>1 l mleka</li>
-            <li>100 g okroglozrnatega riža</li>
-            <li>3 žlice sladkorja</li>
-            <li>1 žlička vanilijevega sladkorja</li>
-            <li>4 žlice medu</li>
-            <li>1 žlička cimeta</li>
+            <li><span data-kolicina="1">1</span> l mleka</li>
+            <li><span data-kolicina="100">100</span> g okroglozrnatega riža</li>
+            <li><span data-kolicina="3">3</span> žlice sladkorja</li>
+            <li><span data-kolicina="1">1</span> žlička vanilijevega sladkorja</li>
+            <li><span data-kolicina="4">4</span> žlice medu</li>
+            <li><span data-kolicina="1">1</span> žlička cimeta</li>
           </ul>
         </div>
       </div>
